@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-01 07:59:17,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-02 16:30:49,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -2642,6 +2642,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 雅安雨城,http://iptv.666230.xyz/iptv/sxg.php/ycpd_2000
 青川综合,http://iptv.666230.xyz/iptv/sxg.php/qcxwzhH265_4000
 青神综合,http://iptv.666230.xyz/iptv/sxg.php/qszh_2000
+青神综合,http://lmt.scqstv.cn/live1/live1.m3u8
 龙泉驿新闻综合,https://quxian.pull.cditv.cn/live/longquanyi.flv?id=sccdlq1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1765744537&ev=20250113&sign=5af66bf71ef7f061c3bbdbb7be3d9eab
 龙泉驿新闻综合,https://quxian.pull.cditv.cn/live/longquanyi.flv?id=sccdlq1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1766361100&ev=20250113&sign=072211900291cea22fa4f9d8d6a40820
 龙泉驿新闻综合,https://quxian.pull.cditv.cn/live/longquanyi.flv?id=sccdlq1&app=com.jiaoxiang.fangnale&version=2.3.4&mac=fu%3Ack%3A92%3A92%3Aff&utk=&nwtime=1766953560&ev=20250113&sign=ee95ada87659bcf86be106fb0bca4771
@@ -4832,7 +4833,9 @@ CN卡通,https://tv123.cc.cd/live.php?ch=67112de2840
 七龙珠,https://live.ottiptv.cc/huya/11601966
 七龙珠,https://live.metshop.top/huya/11601966
 七龙珠,http://cdn.jdshipin.com:8880/huya.php?id=11601966
+七龙珠,https://huyazhibo.de5.net/?id=30273533
 火影忍者,http://cdn.jdshipin.com:8880/huya.php?id=29465866
+火影忍者,https://huyazhibo.de5.net/?id=29465866
 海绵宝宝,https://live.metshop.top/douyu/3949681
 海绵宝宝,https://stream1.freetv.fun/hai-mian-bao-bao-3.ctv
 海绵宝宝,https://t.freetv.fun/live/hai-mian-bao-bao.m3u8
@@ -4850,6 +4853,7 @@ CN卡通,https://tv123.cc.cd/live.php?ch=67112de2840
 中华小当家,http://cdn.jdshipin.com:8880/huya.php?id=11342413
 中华小当家,https://cdn-3.ttvb.eu.org/huya/11342413
 中华小当家,https://cdn.ttvb.eu.org/huya/11342413
+中华小当家,https://huyazhibo.de5.net/?id=30613314
 斗破苍穹玄幻剧,https://live.metshop.top/yy/1356051105
 猫和老鼠,https://live.iill.top/huya/11352879
 猫和老鼠,http://live.iill.top/huya.php?id=11352879
