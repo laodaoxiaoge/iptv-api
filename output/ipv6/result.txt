@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-07 03:17:21,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-07 11:53:16,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -1998,6 +1998,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 辽宁都市,https://t.freetv.fun/live/liao-zhu-du-shi-1.php
 辽宁都市,https://t.freetv.fun/live/liao-zhu-du-shi-1.m3u8
 辽宁都市,https://t.freetv.fun/live/liao-zhu-du-shi-1-1.m3u8
+辽宁都市,http://ls.qingting.fm/live/1099/64k.m3u8
 
 ☘️湖南频道,#genre#
 湖南都市,http://php.jdshipin.com:8880/TVOD/iptv.php?id=hnds
