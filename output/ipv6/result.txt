@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-09 06:36:18,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-09 15:22:57,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -3379,6 +3379,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 安顺新闻,https://ls.qingting.fm/live/5022203/64k.m3u8
 安顺新闻,https://t.freetv.fun/live/an-shun-xin-wen.m3u8
 安顺新闻,https://hplayer1.juyun.tv/camera/154379194.m3u8
+安顺新闻,http://ls.qingting.fm/live/5022203/64k.m3u8
 清镇新闻综合,https://t.freetv.fun/live/qing-zhen-xin-wen-zong-he.m3u8
 贵州2,http://www.qhjx.top:18000/udp/238.255.2.2:5999
 贵州3,http://www.qhjx.top:18000/udp/238.255.2.3:5999
