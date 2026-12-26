@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-26 01:58:13,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-26 10:59:23,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -3622,6 +3622,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 山西文体生活,https://live.lalifeier.eu.org/sxrtv/sxwtsh.m3u8?t=1746393735&key=ef71ca0281e5b344d896cad03a642087
 山西文体生活,http://itv.fj.cn:32/u/tcDFbOiD0wb-IHSDEqJHkNQC/relay/shanxi-culture-sports-life.m3u8
 山西文体生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-culture-sports-life.m3u8
+山西文体生活,http://www.ikerobot.com:1234/626064707
 山西社会与法治,https://live.lalifeier.eu.org/sxrtv/sxshfz.m3u8?t=1745796321&key=71bbd0d7dc1eb84139ebea659e164651
 山西社会与法治,https://live.lalifeier.eu.org/sxrtv/sxshfz.m3u8?t=1746307365&key=9694e5e21a889c83c54bbf66c0e524a0
 山西社会与法治,https://live.lalifeier.eu.org/sxrtv/sxshfz.m3u8?t=1746393735&key=cf4f8ab07efd070291584465074e9386
